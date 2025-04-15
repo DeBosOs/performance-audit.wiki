@@ -1,0 +1,28 @@
+# Lighthouse test
+## Start lighthouse test
+Om te beginnen test ik de site voor mobiele devices. Dat doe ik als volgt:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/16b209f0-4ab9-4a52-a323-3d3477e538e7" />
+
+Dit zijn zijn de resultaten die daar uit kwamen: 
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d5e26090-793b-4d67-841b-c5ab20480300" />
+
+## Cumulative layout shift
+Het eerste probleem dat ik tegen kom is Cumulative layout shift:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bbc081ca-4d4a-442a-bd00-e98fa4492c39" />
+
+Een layout shift is bijvoorbeeld een pop-up waardoor alle content net iets naar onder verplaatst. Al deze verplaatsingen samen zijn de cumulative layout shift. Zie hier onder een mooi voorbeeld hier van:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d8bc5815-7159-4482-8301-981bf9fcc6f6" />
+
+Ik kan alleen zelf met het voorbeeld dat de score geeft de layout shift niet vinden. Wel zie ik een stukje content dat te ver naar beneden staat... Dus wellicht is dit het?
+
+<img width="399" alt="image" src="https://github.com/user-attachments/assets/0887d2e5-22df-4679-8af8-37a2c206dd4a" />
+
+## Largest Content Pain
+Het volgende dat ik tegen kwam was de Largest Content Pain (LCP)
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/673f8bde-319a-43b8-990c-3320c7e0dd8d" />
+
