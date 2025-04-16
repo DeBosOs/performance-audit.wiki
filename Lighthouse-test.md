@@ -26,3 +26,17 @@ Het volgende dat ik tegen kwam was de Largest Content Pain (LCP)
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/673f8bde-319a-43b8-990c-3320c7e0dd8d" />
 
+Dit is de content die het langste duurde met laden
+hiervoor geldt:
+<2.5s = goed
+2.5s - 4s = verbetering nodig
+>4s = slecht
+Deze worden bijvoorbeeld veroorzaakt door een te grote image
+
+## Unused JavaScript
+Tot slot is er nog unused JS
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6aad1d47-2097-455b-8f0b-d8ff650f717b" />
+
+Dit spreekt redelijk voor zich. Er is javascript dat niet gebruikt wordt
+Dit wordt wel geladen maar niet gebruikt. Dat zorgt er voor dat de pagina voor niks langer laadt
